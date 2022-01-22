@@ -37,3 +37,7 @@
   * เมื่อหน้าบ้านทำการยิง GET Request มาพร้อมกับ Recipe Name
   * ระบบนำ Recipe Name ที่ได้รับมาไป Query หาข้อมูลในเมนูทั้งหมด
   * ระบบทำการค้นหาสูตรอาหาร ถ้าเจอสูตรอาหารจะส่งกลับไปให้กับหน้าบ้าน หรือ แสดงผลลัพธ์อีกแบบในกรณีที่หาไม่เจอ
+
+***
+
+# [Prototype](https://www.figma.com/proto/NccS8JgRZyRiY0834PUYQv/Design-SDTP?node-id=81%3A1827&scaling=min-zoom&page-id=1%3A2&starting-point-node-id=81%3A1827)
