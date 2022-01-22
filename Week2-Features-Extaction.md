@@ -9,3 +9,4 @@ Feature: Random Menu
         - ระบบทำการสุ่มอาหารที่พบ 3 ตัวและส่งกลับไปให้กับหน้าบ้าน หรือ แสดงผลลัพธ์อีกแบบในกรณีที่หาไม่เจอ
 
 ![](https://github.com/trabnm1313/SDTP/blob/main/Features%20extraction%20-%20Order%20food.jpg)![]
+![](https://github.com/trabnm1313/SDTP/blob/main/Features%20extraction%20-%20Feature_%20Recipe.jpg)
