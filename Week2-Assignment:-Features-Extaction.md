@@ -46,13 +46,13 @@
 * Test Case : Random Menu
 ![Feature : Random Menu](https://github.com/trabnm1313/SDTP/blob/main/Random%20Menu.png?raw=true)
 ***
-# Feature: Order food
-* Test Case : Order food
-![Feature : OrderFood](https://github.com/trabnm1313/SDTP/blob/main/Order%20Food.png?raw=true)
-***
 # Feature: Get food & store description
 * Test Case : Get food & store description
 ![Feature : GetFood](https://github.com/trabnm1313/SDTP/blob/main/GetFood.png?raw=true)
+***
+# Feature: Order food
+* Test Case : Order food
+![Feature : OrderFood](https://github.com/trabnm1313/SDTP/blob/main/Order%20Food.png?raw=true)
 ***
 # Feature: Search Recipe
 * Test Case : Search Recipe
