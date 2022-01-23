@@ -42,7 +42,19 @@
 
 # [Prototype](https://www.figma.com/proto/NccS8JgRZyRiY0834PUYQv/Design-SDTP?node-id=81%3A1827&scaling=min-zoom&page-id=1%3A2&starting-point-node-id=81%3A1827)
 
+# Feature: Random Menu
+* Test Case : Random Menu
 ![Feature : Random Menu](https://github.com/trabnm1313/SDTP/blob/main/Random%20Menu.png?raw=true)
+***
+# Feature: Order food
+* Test Case : Order food
 ![Feature : OrderFood](https://github.com/trabnm1313/SDTP/blob/main/Order%20Food.png?raw=true)
+***
+# Feature: Get food & store description
+* Test Case : Get food & store description
 ![Feature : GetFood](https://github.com/trabnm1313/SDTP/blob/main/GetFood.png?raw=true)
+***
+# Feature: Search Recipe
+* Test Case : Search Recipe
 ![Feature : ShowRecipe](https://github.com/trabnm1313/SDTP/blob/main/ShowRecipe.png?raw=true)
+***
