@@ -5,7 +5,7 @@
   * [Flow 2](https://github.com/trabnm1313/SDTP/wiki/Flow-2)
   * [Flow 3](https://github.com/trabnm1313/SDTP/wiki/Flow-3)
   * [Flow 4](https://github.com/trabnm1313/SDTP/wiki/Flow-4)
-* [Week 3 Assignment]()
+* [Week 3 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week3-Assignment)
   * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1)
   * [Commit Message]()
   * [Branch]()
