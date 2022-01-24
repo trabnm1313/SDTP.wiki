@@ -1,1 +1,1 @@
-[https://github.com/trabnm1313/SDTP/wiki/Week2-Assignment:-Features-Extaction]Hello
+[https://github.com/trabnm1313/SDTP/wiki/Week2-Assignment:-Features-Extaction](Hello)
