@@ -6,6 +6,6 @@
   * [Flow 3](https://github.com/trabnm1313/SDTP/wiki/Flow-3)
   * [Flow 4](https://github.com/trabnm1313/SDTP/wiki/Flow-4)
 * [Week 3 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week3-Assignment)
-  * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1)
+  * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))
   * [Commit Message]()
   * [Branch]()
