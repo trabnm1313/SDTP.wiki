@@ -3,10 +3,10 @@
 > การ commit ของทีมจะเป็นภาษาไทยและใช้คำภาษาอังกฤษในบางครั้ง เพื่อความสะดวกในการทำงาน
 ## Add new code or feature :sparkles:
 สัญลักษณ์ที่เลือก คือ :sparkles: สำหรับการเพิ่ม code หรือ feature ใหม่
-* Ex. เพิ่ม feature คำนวณค่า BMI
+* Ex. :sparkles:เพิ่ม feature คำนวณค่า BMI
 ## Update code or feature :wrench:
 สัญลักษณ์ที่เลือก คือ :wrench: สำหรับการเปลี่ยนแปลงหรือปรับปรุง code หรือ feature
-* Ex. ปรับปรุงส่วนของ function ซื้ออาหาร
+* Ex. :wrench:ปรับปรุงส่วนของ function ซื้ออาหาร
 ## Merging or Branching :tada:
 ## Delete code or file :fire:
 ## Refactoring :recycle:
