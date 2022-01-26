@@ -1,7 +1,7 @@
 ## [Home](https://github.com/trabnm1313/SDTP/wiki)
 * [Week 1 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week1-Assignment:-Project-Management-Tools)
 * [Week 2 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week2-Assignment:-Features-Extaction)
-  * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1)
+  * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))
   * [Flow 2](https://github.com/trabnm1313/SDTP/wiki/Flow-2)
   * [Flow 3](https://github.com/trabnm1313/SDTP/wiki/Flow-3)
   * [Flow 4](https://github.com/trabnm1313/SDTP/wiki/Flow-4)
