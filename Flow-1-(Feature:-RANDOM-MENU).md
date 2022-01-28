@@ -45,7 +45,16 @@
 
 ## Technical
 > ### Frontend
-นำรูปมาแปะพร้อมเขียนอธิบาย
+ ### Stack
+  * HTML
+  * CSS
+  * Bootstrap 
+  * Vue.js
+  * Axios
+
+ ### Deploy: Firebase 
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/1335026.png?raw=true" width="120">
+
 > ### Backend
 นำรูปมาแปะพร้อมเขียนอธิบาย
 > ### Database: Firebase Cloud-FireStore
