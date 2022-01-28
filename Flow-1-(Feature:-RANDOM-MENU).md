@@ -62,6 +62,8 @@
 
 ## Technical
 > ### Frontend
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Miro/Flow1-Tech-Frontend.png?raw=true" height="350">
+
 * HTML
 * CSS
 * Bootstrap 
@@ -71,6 +73,8 @@
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/CSS3_logo_and_wordmark.svg(1).png?raw=true" width="100">
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/bootstrap-stack.png?raw=true" width="120">
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/vue-logo.png?raw=true" width="120">
+
+***
 
 > ### Backend
   
