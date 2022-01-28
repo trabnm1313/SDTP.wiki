@@ -4,10 +4,10 @@
   
 ## ขั้นตอนทำ Pull Request  
 ![README.md in branch main after merge branch](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/main.PNG)  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : README.md ใน branch main***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : README.md ใน branch main***
 
 ![README.md in branch main after merge branch](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/develop.PNG)  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : README.md ใน branch develop***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : README.md ใน branch develop***
 
 
   
