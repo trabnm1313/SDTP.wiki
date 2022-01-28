@@ -77,12 +77,19 @@
 ***
 
 > ### Backend
-  
+
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Miro/Flow1-RandomAPI.png?raw=true" height="350">
+
 * Node.js
 * Express.js
   
 ![BackendLogo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/backend-logo.png)
-  
+
+ ### Flow
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Miro/Flow1-RandomAPI-Flow.png?raw=true">
+
+***
+
 > ### Database: Firebase Cloud-FireStore
   
 ### Menu Data Structure  
