@@ -35,7 +35,7 @@
 
 
 ## Branch Features 
-เป็น branch ที่แตกออกจาก branch develop เท่านั้น ซึ่ง branch features นั้นจะเอาไว้ให้ นักพัฒนาของเราพัฒนา feature แต่ละส่วน โดยเราจะแบ่งงานอย่างชัดเจน เช่น อย่างเราจะทำ ระบบสุ่มอาหารและร้านค้า เราก็จะแบ่งออกเป็นงานเลย ก็จะมี Random Menu, Get Food, Order Food, Search recipe ซึ่งเวลาเราแยก branch ออกเราก็แยกเป็น feature ไปเลย เช่น Features/Random Menu อย่างนี้เป็นต้น ซึ่งเมื่อทำ Features นั้น ๆ เสร็จเรียบร้อยจะทำการ merge code เขา branch dev เพื่อการ test และอัปเดต feature ของโปรแกรม
+เป็น branch ที่แตกออกจาก branch develop เท่านั้น ซึ่ง branch features นั้นจะเอาไว้ให้ นักพัฒนาของเราพัฒนา feature แต่ละส่วน โดยเราจะแบ่งงานอย่างชัดเจน เช่น อย่างเราจะทำ ระบบสุ่มอาหารและร้านค้า เราก็จะแบ่งออกเป็นงานเลย ก็จะมี Random Menu, Get Food, Order Food, Search recipe ซึ่งเวลาเราแยก branch ออกเราก็แยกเป็น feature ไปเลย เช่น Features/Random Menu อย่างนี้เป็นต้น ซึ่งเมื่อทำ Features นั้น ๆ เสร็จเรียบร้อยจะทำการ merge code เข้า branch dev เพื่อการ test และอัปเดต feature ของโปรแกรม
 
 ![Create Feature Branch](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/branch_step/Feature%20Random.png?raw=true)
 
