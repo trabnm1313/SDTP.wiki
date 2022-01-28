@@ -5,13 +5,14 @@
 
 > โดยเราจะมี Git Flow ประมาณนี้
 
+***
 
 ## Branch Master (Main) 
 เป็น branch ที่ถูกสร้างขึ้นเป็นตัวเริ่มต้นอยู่แล้ว ไม่จำเป็นต้องสร้างขึ้นเอง และเป็น branch ที่ใช้สำหรับเก็บ project ตอนเป็น product  เราก็ setting ทุกอย่างให้พร้อมก่อนที่จะเอาเข้ามาใน branch นี้ เพราะ branch นี้เราจะใช้สำหรับ deploy ขึ้น server เลย
 
 ![Git Branch Main](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/branch_step/Git%20Desktop.png?raw=true)
 
-> ในรูปนี้จะเห็นว่ามี Branch Main ที่ยังไม่ได้ Pull origin คือเราจำเป็นจะต้อง pull origin เพื่ออัพเดต branch main
+> ในรูปนี้จะเห็นว่ามี Branch Main ที่ยังไม่ได้ Pull origin คือเราจำเป็นจะต้อง pull origin ก่อนเพื่ออัพเดต branch main
 
 ![Git Branch Main](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/branch_step/fecthnow.png?raw=true)
 
@@ -23,7 +24,7 @@
 
 ![Create Branch Dev](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/branch_step/create%20branch.png?raw=true)
 
-> ในรูปนี้จะเป็นการสร้าง Branch Dev เพื่อใช้ในการเป็นกิ่งหลัก
+> ในรูปนี้จะเป็นการสร้าง Branch Dev เพื่อใช้ในการเป็นกิ่งหลักในการทำงาน
 
 ![Publish Dev Branch](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/branch_step/Dev%20publish.png?raw=true)
 
