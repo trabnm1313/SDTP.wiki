@@ -73,22 +73,31 @@
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/vue-logo.png?raw=true" width="120">
 
 > ### Backend
-นำรูปมาแปะพร้อมเขียนอธิบาย
+  
+### Menu Data Structure  
+| Attributes | Datatype |
+| ------------- | ------------- |
+| ID | String (Auto generate) |
+| name | String |
+| description| String |
+| recipe | Object |
+| tags | Array[String] |
+  
 > ### Database: Firebase Cloud-FireStore
 นำรูปมาแปะพร้อมเขียนอธิบาย (ถ้ามี)  
 * Collection: Menu   
 * Attributes: 
-  * Id: number (auto generate)
-  * Name: String
-  * Description: String
-  * Recipe: {  
+  * ID: number (auto generate)
+  * name: String
+  * description: String
+  * recipe: {  
       "Steps": Array [String]  
       "Ingredient": Array [{
       "item": String, 
       "value": number
       }]    
     }
-* Tags: Array [String]
+* tags: Array [String]
 
 
 
