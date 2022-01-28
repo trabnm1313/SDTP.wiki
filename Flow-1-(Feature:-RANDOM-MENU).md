@@ -62,13 +62,11 @@
 
 ## Technical
 > ### Frontend
- ### Stack
-  * HTML
-  * CSS
-  * Bootstrap 
-  * Vue.js
-  * Axios
-
+* HTML
+* CSS
+* Bootstrap 
+* Vue.js
+* Axios
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/html.png?raw=true" height="150">
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/CSS3_logo_and_wordmark.svg(1).png?raw=true" width="100">
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/bootstrap-stack.png?raw=true" width="120">
