@@ -52,6 +52,11 @@
   * Vue.js
   * Axios
 
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/html(1).png?raw=true" width="120">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/CSS3_logo_and_wordmark.svg(1).png?raw=true" width="120">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/bootstrap-stack.png?raw=true" width="120">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/vue-logo.png?raw=true" width="120">
+
  ### Deploy: Firebase 
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/1335026.png?raw=true" width="120">
 
