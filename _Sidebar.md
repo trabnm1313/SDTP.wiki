@@ -8,6 +8,6 @@
 * [Week 3 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week3-Assignment)
   * [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))
   * [Commit Message](https://github.com/trabnm1313/SDTP/wiki/Commit-Message)
-  * [Branch]()
+  * [Branch](https://github.com/trabnm1313/SDTP/wiki/Branch)
   * [Pull Requests](https://github.com/trabnm1313/SDTP/wiki/Pull-Requests)
   * [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
