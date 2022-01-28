@@ -3,7 +3,7 @@
 
 ในการเขียนโค้ด จะมีการใช้ Extension ที่ชื่อว่า Prettier มาช่วยในการจัด Format ในการเขียนโค้ดให้อยู่ในรูปเดียวกัน เพื่อช่วยให้คนในทีมสามารถเข้าใจโค้ดได้ไม่ยาก และลดเวลาที่ใช้ในการจัด Format ด้วยตัวเอง  
   
-<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/prettier-logo.png" width="120">  
+![Prettier Logo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/prettier-logo.png)
   
 ## หลักการและรูปแบบในการเขียนโค้ด  
 * จะไม่มีโค้ดที่ใช้ในการ Log ข้อมูลหรือแก้บัค ณ ขณะ Deploy Application
