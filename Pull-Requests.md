@@ -29,13 +29,13 @@
   
 ![Open Pull requests](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/PRmore.PNG)  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;
 ***Image : Open Pull requests***
 
 หลังจากที่ Reviewer ได้ตรวจสอบความถูกต้องของไฟล์ที่มีการเปลี่ยนแปลงแล้ว Reviewer จะเป็นคนกด Merge branch เอง
 ![Pull requests](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/PR.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;
 ***Image : Pull requests***
 
 ![Pull requests pass](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/success.PNG)
