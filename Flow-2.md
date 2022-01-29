@@ -60,8 +60,7 @@
 ## Database
 * Collection: Store
 * Attributes: 
-  * storeID: dff1dba8-df57-4819-8c8e-a6859247aac1
-  * storeName: "รัศมีขายอาหาร"
+
 
         `Store: { 
 
