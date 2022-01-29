@@ -119,17 +119,20 @@
 
 * Collection: Menu   
 * Attributes: 
-  * ID: number (auto generate)
-  * name: String
-  * description: String
+  * ID: a62efc05-373e-4308-a834-1d8940803a6a
+  * name: "ข้าวผัดหมู"
+  * description: "ข้าวที่นำไปผัดกับหมูใส่ซอสปรุงรสและเครื่องเขียง"
   * recipe: {  
-      "Steps": Array [String]  
+      "Steps": ["เตรียมวัสถุดิบ", "นำข้าวลงไปผัด", "ใส่น้ำตาล และ น้ำปลา 2 ช้อนโต๊ะ", "ใส่หมู", ...]  
       "Ingredient": Array [{
-      "item": String, 
-      "value": number
+      "item": "หมู", 
+      "value": 500g
+      },{
+      "item": "ข้าว"
+      "value": 100g
       }]    
     }
-* tags: Array [String]
+* tags: ["ข้าว", "หมู", "ผัด", ...]
 
 
 
