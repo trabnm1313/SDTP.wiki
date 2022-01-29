@@ -98,6 +98,22 @@
 * Express.js
   
 ![BackendLogo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/backend-logo.png)
+  
+ ### API  
+  |  | EndPoint | Port | Request | Parameters | Response | RandomList | Reponse Status |
+  | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+  | Random Menu API | "/randomMenu" | 9494 | "GET" | Filters ที่ผู้ใช้ใส่ | JSON |  Array[Object] | 200 OK<br/> 400 Bad Request: หากไม่ได้รับ Parameter ที่ถูกต้อง<br/> 404 Not Found: หากไม่มีผลลัพธ์การค้นหา<br/> 500 Internal Server Error: หาก Server backend เกิดข้อผิดพลาด|
+ 
+Endpoint: “/randomMenu” 
+Port: 9494 
+REQUEST: GET 
+รับ URL Parameters เป็นตัวกรองต่างๆที่ผู้ใช้งานเลือก 
+RESPONSE: JSON 
+200 OK  
+RandomList : Array [object] 
+400 Bad Request หากไม่ได้รับ Parameter ที่ถูกต้อง 
+404 Not Found หากไม่มีผลลัพธ์การค้นหา 
+500 Internal Server Error หาก Server backend เกิดข้อผิดพลาด
 
  ### Flow
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Miro/Flow1-RandomAPI-Flow.png?raw=true">
