@@ -99,22 +99,47 @@
   
 ![BackendLogo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/backend-logo.png)
   
- ### API  
-  |  | EndPoint | Port | Request | Parameters | Response | RandomList | Reponse Status |
-  | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-  | Random Menu API | "/randomMenu" | 9494 | "GET" | Filters ที่ผู้ใช้ใส่ | JSON |  Array[Object] | 200 OK<br/> 400 Bad Request: หากไม่ได้รับ Parameter ที่ถูกต้อง<br/> 404 Not Found: หากไม่มีผลลัพธ์การค้นหา<br/> 500 Internal Server Error: หาก Server backend เกิดข้อผิดพลาด|
- 
-Endpoint: “/randomMenu” 
-Port: 9494 
-REQUEST: GET 
-รับ URL Parameters เป็นตัวกรองต่างๆที่ผู้ใช้งานเลือก 
-RESPONSE: JSON 
-200 OK  
-RandomList : Array [object] 
-400 Bad Request หากไม่ได้รับ Parameter ที่ถูกต้อง 
-404 Not Found หากไม่มีผลลัพธ์การค้นหา 
-500 Internal Server Error หาก Server backend เกิดข้อผิดพลาด
-
+ ### Random Menu API  
+> ใข้สำหรับสุ่มเมนูอาหารมากสุด 3 เมนูโดยใช้ Filters/Tags ที่ User ใส่เข้ามา
+  
+<table>
+<tbody>
+<tr>
+    <td>End Point</td>
+    <td>"/randomMenu"</td>
+  </tr>
+  <tr>
+    <td>Port</td>
+    <td>9494</td>
+  </tr>
+  <tr>
+    <td>Request</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td>Parameters</td>
+    <td>Filters ที่รับเข้ามา</td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td>JSON Array[Object]</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Status Message<br></td>
+    <td>200 OK</td>
+  </tr>
+  <tr>
+    <td>400 Bad Request: หากไม่ได้รับ Parameter ที่ถูกต้อง</td>
+  </tr>
+  <tr>
+    <td>404 Not Found: หากไม่มีผลลัพธ์การค้นหา</td>
+  </tr>
+  <tr>
+    <td>500 Internal Server Error: หาก Server backend เกิดข้อผิดพลาด</td>
+  </tr>
+</tbody>
+</table>  
+  
  ### Flow
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Miro/Flow1-RandomAPI-Flow.png?raw=true">
 
