@@ -26,8 +26,64 @@
 ตาราง excel มาแปะ
 ## Technical
 > ### Frontend
-นำรูปมาแปะพร้อมเขียนอธิบาย
+![Frontend flow2](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Tech-Frontend.png?raw=true)
+
+* HTML
+* CSS
+* Bootstrap 
+* Vue.js
+* Axios
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/html.png?raw=true" height="150">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/CSS3_logo_and_wordmark.svg(1).png?raw=true" width="100">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/bootstrap-stack.png?raw=true" width="120">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/vue-logo.png?raw=true" width="120">
+
+***
+
 > ### Backend
-นำรูปมาแปะพร้อมเขียนอธิบาย
-> ### Database
-นำรูปมาแปะพร้อมเขียนอธิบาย (ถ้ามี)
+![Backend Flow2](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Tech-Backend.png?raw=true)
+* Node.js
+* Express.js
+* StoreAPI
+  * Endpoint: “/search/menu”
+  * Port: 9494
+  * REQUEST: GET
+    * รับ URL Parameters เป็นชื่อเมนูอาหารที่ผู้ใช้ค้นหา
+  * RESPONSE: JSON
+    * 200 OK
+      * Store:[Object] ของร้านค้า
+    * 400 Bad Request หากไม่ได้รับ Parameter ที่ถูกต้อง
+    * 404 Not Found หากไม่มีผลลัพธ์การค้นหา
+    * 500 Internal Server:Error หาก Server backend เกิดข้อผิดพลาด
+
+> ### Flow
+![GetStore Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Getstore-Flow.png?raw=true)
+
+## Database
+* Collection: Store
+* Attributes: 
+  * storeID: dff1dba8-df57-4819-8c8e-a6859247aac1
+  * storeName: "รัศมีขายอาหาร"
+
+
+      ` Store: { 
+
+		storeID: “dff1dba8-df57-4819-8c8e-a6859247aac1”, 
+
+		storeName: “รัศมีขายอาหาร”, 
+
+		menu: [{  ID: "a62efc05-373e-4308-a834-1d8940803a6a", 
+                          name: "ข้าวผัดหมู", 
+                          description: "ข้าวที่นำไปผัดกับหมูใส่ซอสปรุงรสและเครื่องเขียง", 
+                          recipe: { "Steps": ["เตรียมวัสถุดิบ", "นำข้าวลงไปผัด", "ใส่น้ำตาล และ น้ำปลา 2 ช้อนโต๊ะ", "ใส่หมู"],  
+                                    "Ingredient": Array [{ "item": "หมู", "value": 500g },{ "item": "ข้าว" "value": 100g }] }, 
+                          tags: ["ข้าว", "หมู", "ผัด"] },
+                       {  ID: "eb0f912c-ca6a-4144-af30-caf31b8dbfb6", 
+                          name: "ข้าวผัดไก่", 
+                          description: "ข้าวที่นำไปผัดกับไก่คลุกกับซอสปรุงรส", 
+                          recipe: { "Steps": ["เตรียมวัสถุดิบที่ใช้ในการประกอบอาหาร", "นำข้าวลงไปผัด", "ใส่น้ำตาลและซอสปรุงรส 1 ช้อนโต๊ะ", "ใส่ไก่"], 
+                                    "Ingredient": Array [{ "item": "ไก่", "value": 600g },{ "item": "ข้าว" "value": 100g }] }, 
+                          tags: ["ข้าว", "ไก่", "ผัด"] }
+                      ]
+              } `
+  
