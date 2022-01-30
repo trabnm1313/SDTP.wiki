@@ -128,7 +128,19 @@
 > ### Flow
 ![GetStore Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Getstore-Flow.png?raw=true)
 
-## Database
+***
+
+> ### Database: Firebase Cloud-FireStore
+
+### Store Data Structure  
+| Attributes | Datatype |
+| ------------- | ------------- |
+| storeID | String (Auto generate) |
+| storeName | String |
+| menu| Array[Menu] |
+
+### Examples  
+
 * Collection: Store
 * Attributes: 
 
