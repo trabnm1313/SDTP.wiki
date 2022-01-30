@@ -62,7 +62,7 @@
 </tbody>
 </table>
 
- ## Data Samples  
+**Data Sample for Acceptance Test**
 > ตัวอย่าง Data ที่อยู่ในฐานข้อมูล
   
 <table>
