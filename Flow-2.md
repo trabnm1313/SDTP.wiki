@@ -63,7 +63,6 @@
 </table>
 
 **Data Sample for Acceptance Test**
-> ตัวอย่าง Data ที่อยู่ในฐานข้อมูล
   
 <table>
 <thead>
@@ -157,7 +156,7 @@
 </tbody>
 </table>
 
-> ### Flow
+### Flow
 ![GetStore Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Getstore-Flow.png?raw=true)
 
 ***
