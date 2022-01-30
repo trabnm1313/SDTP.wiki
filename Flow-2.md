@@ -113,17 +113,49 @@
 ![Backend Flow2](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Tech-Backend.png?raw=true)
 * Node.js
 * Express.js
-* StoreAPI
-  * Endpoint: “/search/menu”
-  * Port: 9494
-  * REQUEST: GET
-    * รับ URL Parameters เป็นชื่อเมนูอาหารที่ผู้ใช้ค้นหา
-  * RESPONSE: JSON
-    * 200 OK
-      * Store:[Object] ของร้านค้า
-    * 400 Bad Request หากไม่ได้รับ Parameter ที่ถูกต้อง
-    * 404 Not Found หากไม่มีผลลัพธ์การค้นหา
-    * 500 Internal Server:Error หาก Server backend เกิดข้อผิดพลาด
+
+![BackendLogo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/backend-logo.png)
+
+ ### Store API
+> ใข้สำหรับค้นหาเมนูอาหารโดยใช้ ชื่อเมนูอาหาร ที่ User ใส่เข้ามา
+
+<table>
+<tbody>
+<tr>
+    <td>End Point</td>
+    <td>"/search/menu"</td>
+  </tr>
+  <tr>
+    <td>Port</td>
+    <td>9494</td>
+  </tr>
+  <tr>
+    <td>Request</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td>Parameters</td>
+    <td>ชื่อเมนูอาหาร ที่รับเข้ามา</td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td>JSON Array[Object]</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Status Message<br></td>
+    <td>200 OK</td>
+  </tr>
+  <tr>
+    <td>400 Bad Request: หากไม่ได้รับ Parameter ที่ถูกต้อง</td>
+  </tr>
+  <tr>
+    <td>404 Not Found: หากไม่มีผลลัพธ์การค้นหา</td>
+  </tr>
+  <tr>
+    <td>500 Internal Server Error: หาก Server backend เกิดข้อผิดพลาด</td>
+  </tr>
+</tbody>
+</table>
 
 > ### Flow
 ![GetStore Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Flow2/Flow2-Getstore-Flow.png?raw=true)
