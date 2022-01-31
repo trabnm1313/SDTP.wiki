@@ -10,5 +10,5 @@
   * [Flow 2](https://github.com/trabnm1313/SDTP/wiki/Flow-2)
   * [Commit Message](https://github.com/trabnm1313/SDTP/wiki/Commit-Message)
   * [Branch Strategy](https://github.com/trabnm1313/SDTP/wiki/Branch)
-  * [Pull Requests](https://github.com/trabnm1313/SDTP/wiki/Pull-Requests)
+  * [Pull Request](https://github.com/trabnm1313/SDTP/wiki/Pull-Request)
   * [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
