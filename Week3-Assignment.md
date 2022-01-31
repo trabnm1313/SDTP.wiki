@@ -1,5 +1,5 @@
 ## สารบัญอยู่ทางนี้เลยฮะ
 [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))  
 [Commit Message](https://github.com/trabnm1313/SDTP/wiki/Commit-Message)  
-[Branch](https://github.com/trabnm1313/SDTP/wiki/Branch)  
+[Branch Strategy](https://github.com/trabnm1313/SDTP/wiki/Branch)  
 [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
