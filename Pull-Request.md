@@ -1,6 +1,6 @@
 > การทำ Pull Request  
   
-ก่อนที่จะทำการ merge branch เราจะทำ Pull Requests ทุกครั้ง โดยที่จะเลือกสมาชิกในทีม 1 คนเป็น Reviewer(ซึ่งคนในทีมที่จะรับหน้าที่นี้ก็คือ trabnm1313) คอยทำหน้าที่ตรวจสอบความถูกต้องต่างๆของ Code ที่จะ Merge กลับเข้าไปที่ Branch หลักก่อนที่แยกออกมา  
+ก่อนที่จะทำการ merge branch เราจะทำ Pull Request ทุกครั้ง โดยที่จะเลือกสมาชิกในทีม 1 คนเป็น Reviewer(ซึ่งคนในทีมที่จะรับหน้าที่นี้ก็คือ trabnm1313) คอยทำหน้าที่ตรวจสอบความถูกต้องต่างๆของ Code ที่จะ Merge กลับเข้าไปที่ Branch หลักก่อนที่แยกออกมา  
   
 ## ขั้นตอนทำ Pull Request  
 ![README.md in branch main after merge branch](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/main.PNG)  
@@ -11,7 +11,7 @@
 
 
   
-เมื่อต้องการจะ Merge Branch Develop กลับไป Branch Main จะไปสร้าง Pull Requests และใส่รายละเอียดและกำหนด Reviewer, Assignees, Labels  
+เมื่อต้องการจะ Merge Branch Develop กลับไป Branch Main จะไปสร้าง Pull Request และใส่รายละเอียดและกำหนด Reviewer, Assignee, Labels  
   
 > Reviewer  
   
@@ -19,7 +19,7 @@
   
 > Assignee  
   
-* คือ ผู้จะเป็นคนแก้ไขเมื่อ Pull requests นั้นมีปัญหาแล้วถูกตีกลับให้ไปแก้ไข
+* คือ ผู้จะเป็นคนแก้ไขเมื่อ Pull Request นั้นมีปัญหาแล้วถูกตีกลับให้ไปแก้ไข
   
 > Labels  
   
@@ -30,18 +30,18 @@
 ![Open Pull requests](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/PRmore.PNG)  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 &emsp;&emsp;
-***Image : Open Pull requests***
+***Image : Open Pull Request***
 
 หลังจากที่ Reviewer ได้ตรวจสอบความถูกต้องของไฟล์ที่มีการเปลี่ยนแปลงแล้ว Reviewer จะเป็นคนกด Merge branch เอง
 ![Pull requests](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/PR.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 &emsp;&emsp;
-***Image : Pull requests***
+***Image : Pull Request***
 
 ![Pull requests pass](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/success.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : README.md ใน branch main หลังจาก merge branch***
 
-แต่ถ้า Reviewer ตรวจสอบแล้วพบว่า Pull Requests นั้นไม่ผ่านจะมีการ Request Change ให้กลับไปแก้มาใหม่ก่อนจนกว่าจะผ่าน  
+แต่ถ้า Reviewer ตรวจสอบแล้วพบว่า Pull Request นั้นไม่ผ่านจะมีการ Request Change ให้กลับไปแก้มาใหม่ก่อนจนกว่าจะผ่าน  
   
 ![Pull requests Change requested](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Pull%20Requsets/notpass.PNG)  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
