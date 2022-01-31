@@ -2,4 +2,5 @@
 [Flow 1](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))  
 [Commit Message](https://github.com/trabnm1313/SDTP/wiki/Commit-Message)  
 [Branch Strategy](https://github.com/trabnm1313/SDTP/wiki/Branch)  
+[Pull Request](https://github.com/trabnm1313/SDTP/wiki/Pull-Request)  
 [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
