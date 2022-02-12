@@ -11,7 +11,7 @@
 
 Description : หน้า Main เป็นหน้าหลักที่ user จะเข้ามาพบเจอเป็นส่วนแรก โดยจะทำหน้าที่ลิงก์ไปที่ส่วนอื่นๆของเว็บไซต์
 
-<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Main%20Page.png?raw=true" width="300">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Main%20Page.png?raw=true" width="400">
 
 ### Subtasks:
 * สร้าง component (เวลาทำงาน 1 ชม.)
@@ -31,7 +31,7 @@ Description : หน้า Main เป็นหน้าหลักที่ us
 
 Description : หน้า Menu Filter เป็นส่วนหนึ่งของ Feature: Random Menu เป็นหน้าสำหรับเอาไว้เลือก filter เพื่อให้ระบบสุ่มเมนูออกมาได้ตรงตามความต้องการ 
 
-<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Menu%20Filter%20Page.png?raw=true" width="300">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Menu%20Filter%20Page.png?raw=true" width="400">
 
 ### Subtasks:
 * สร้าง component (เวลาทำงาน 1 ชม.) 
@@ -45,6 +45,27 @@ Description : หน้า Menu Filter เป็นส่วนหนึ่ง�
 
 ### เงื่อนไขการสำเร็จ:  สามารถแสดงผลและกดเลือก Filter ต่างๆ เเล้วทำการส่งค่าไปให้หน้า RandomDisplay หรือสามารถกดกลับไปที่หน้า Main ได้
 
+## Task : หน้า Random Display Page
+
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20Random%20Display%20Page.png?raw=true" width="400">
+
+ผู้รับผิดชอบ Task :  ปิยะพิชฌ์ จุลพันธ์
+
+Description :  หน้าแสดงผลลัพธ์การสุ่มให้ user ดู
+
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Random%20Display%20Page.png?raw=true" width="400">
+
+### Subtasks:
+* สร้าง component (เวลาทำงาน 1 ชม.)
+  * สร้าง component ในส่วนของหน้า Random Display Page ให้ครบตาม Design 
+* จัดหน้า (เวลาทำงาน 1 ชม.) 
+  * จัด component ให้แสดงผลตรงตาม Design ของหน้า Random Display Page 
+* เชื่อมกับหน้า Filter (เวลาทำงาน 1 ชม.) 
+  * เชื่อมต่อกับหน้า Filter เพื่อรับค่ามาใช้ Query 
+* เชื่อมหลังบ้าน (เวลาทำงาน 1 ชม.) 
+  * เชื่อมต่อ API หลังบ้านเพื่อทำการดึงข้อมูลจาก Firestore 
+
+### เงื่อนไขการสำเร็จ:  สามารถแสดงผลลัพธ์การสุ่ม Manu ที่ทำการดึงข้อมูลจาก API ได้สำเร็จ เเละสามารถกดย้อนกลับไปหาหน้า Filter ได้
 
 ## Backend Tasks
 ### Collaborators
