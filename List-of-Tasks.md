@@ -72,8 +72,29 @@ Description :  หน้าแสดงผลลัพธ์การสุ่�
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/ReViewIVizz.jpg?raw=true" width="120"> | <img src="https://github.com/Bot-Bank100/SDTP/blob/picture/profile/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9B%E0%B8%A3.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/trabnm1313.jpg?raw=true" width="120"> |
 | :---: | :---: | :---: |
 | เกษราภรณ์ เดชบุญ | ณชนน บุญสนอง | ธนาธร เรืองอารี |
-### Tasks
-นำรูปมาแปะและเขียนอธิบาย
+
+## Task : Random Menu API
+
+![API Random](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20Random%20Menu%20API.png?raw=true)
+
+ผู้รับผิดชอบ Task : ธนาทร เรืองอารี
+
+![Subtasks api](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Random%20Menu%20API.png?raw=true)
+
+### Subtasks:
+* เชื่อม server กับ firebase (เวลาทำงาน 1 ชม.) 
+  * Config firebase ตัว project ให้สามารถใช้งานเข้ากับ Firestore ได้ 
+* เขียน API รับ Request ส่ง Response (เวลาทำงาน 1 ชม.) 
+  * เขียน API ในการดึงข้อมูลมาใช้ในการสุ่มเมนูอาหารเเล้วส่งผลลัพธ์ให้กับหน้าบ้าน 
+* เขียน Random Logic (เวลาทำงาน 1 ชม.) 
+  * เขียนและออกแบบรูปแบบ เงื่อนไข ที่จะสุ่มผลลัพธ์ออกมา 
+* Test API (เวลาทำงาน 1 ชม.) 
+  * ทดสอบว่า API ทำงานได้ปกติหรือไม่ บน Localhost เพื่อหา bug ที่จะเกิดขึ้น
+* Deploy ขึ้น Firebase Cloud Function (เสียเงิน)
+  * นำ API ขึ้น Server Cloud Firebase
+
+### เงื่อนไขการสำเร็จ: API สามารถดึงข้อมูลจาก Database เเล้วทำการสุ่มผลลัพธ์ออกมาส่งให้กับหน้าบ้านได้
+-------------------------------
 
 ## Database Tasks
 ### Collaborators
