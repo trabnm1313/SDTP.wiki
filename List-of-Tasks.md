@@ -3,8 +3,48 @@
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Cheesekung.jpg?raw=true" width="120"> | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/EveGalaxy.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Sumate208.png?raw=true" width="120"> |
 | :---: | :---: | :---: |
 | ปิยะพิชฌ์ จุลพันธ์ | วรเมธ สาริกาเกตุ | สุเมธ ศิลมั่น |
-### Tasks
-นำรูปมาแปะและเขียนอธิบาย
+## Task Name : หน้า Main
+
+{ รูป Task Main }
+
+ผู้รับผิดชอบ Task : วรเมธ สาริกาเกตุ
+
+Description : หน้า Main เป็นหน้าหลักที่ user จะเข้ามาพบเจอเป็นส่วนแรก โดยจะทำหน้าที่ลิงก์ไปที่ส่วนอื่นๆของเว็บไซต์
+
+ {รูป Subtask Main}
+
+### Subtasks:
+* สร้าง component (เวลาทำงาน 1 ชม.)
+  * สร้าง component ในส่วนของหน้า Main ให้ครบตาม UI Design
+* จัดหน้า (เวลาทำงาน 1 ชม.)
+  * จัด component ให้แสดงผลตรงตาม UI Design ของหน้า Main 
+* เชื่อมกับหน้า Filter (เวลาทำงาน 1 ชม.)
+  * เชื่อมต่อหน้า Main ให้สามารถ Navigate ไปหน้า FIlter ได้
+
+### เงื่อนไขการสำเร็จ: สามารถแสดงผลหน้า Main ได้ตามที่ Design ไว้
+
+## Task : หน้า Menu Filter
+
+{ รูป Task Menu Filter   }
+
+ผู้รับผิดชอบ Task : สุเมธ ศิลมั่น
+
+Description : หน้า Menu Filter เป็นส่วนหนึ่งของ Feature: Random Menu เป็นหน้าสำหรับเอาไว้เลือก filter เพื่อให้ระบบสุ่มเมนูออกมาได้ตรงตามความต้องการ 
+
+ { รูป Subtask Menu FIlter }
+
+### Subtasks:
+* สร้าง component (เวลาทำงาน 1 ชม.) 
+  * สร้าง component ในส่วนของหน้า Menu Filter ให้ครบตาม UI Design 
+* จัดหน้า (เวลาทำงาน 1 ชม.) 
+  * จัด component ให้แสดงผลตรงตาม UI Design ของหน้า Menu Filter 
+* เชื่อม component กับ data (เวลาทำงาน 30 น.) 
+  * เชื่อม vue model กับ data ต่างๆ 
+* เชื่อมกับหน้า Main (เวลาทำงาน 1 ชม.) 
+  * สร้าง Navigation ไปที่หน้า Main และ หน้า RandomDisplay
+
+### เงื่อนไขการสำเร็จ:  สามารถแสดงผลและกดเลือก Filter ต่างๆ เเล้วทำการส่งค่าไปให้หน้า RandomDisplay หรือสามารถกดกลับไปที่หน้า Main ได้
+
 
 ## Backend Tasks
 ### Collaborators
