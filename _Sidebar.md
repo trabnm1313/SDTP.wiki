@@ -12,7 +12,7 @@
   * [Branch Strategy](https://github.com/trabnm1313/SDTP/wiki/Branch)
   * [Pull Request](https://github.com/trabnm1313/SDTP/wiki/Pull-Request)
   * [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
-* [Week 4 Assignment]()
+* [Week 4 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-4-Assignment)
   * [Killer Feature](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))
   * [List of Tasks]()
   * [Deployment]()
