@@ -34,10 +34,10 @@
 
 ได้มีการทำ Pull Request(PR) กันจริงๆทุกครั้งก่อนที่จะ Merge Branch 
 ![Pull Request ทั้งหมด](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/All%20PR.PNG)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่างการขอ Merge Branch โดย Pull Request***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่างการขอ Merge Branch โดย Pull Request***
 
 > การทำ Review
 
 มีการ Review Pull Request ก่อนที่จะ Merge Branch โดย Reviewer ของทีม โดยในภาพตัวอย่างด้านล่างจะเห็นได้ว่า Reviewer ได้ทำการ Review แล้วพบจุดบกพร่อง 2 จุดจึงแจ้งกลับไปยัง Coder เพื่อให้แก้ไขก่อนที่จะ Merge Branch 
 ![การ Review](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/PR%20Reviwe.PNG)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : การ Review Pull Request***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : การ Review Pull Request***
