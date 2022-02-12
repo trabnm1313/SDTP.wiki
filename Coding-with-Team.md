@@ -1,7 +1,7 @@
 ## Commit Message Format
 >การใช้สัญลักษณ์(icon) ex.:sparkles: / :wrench: / :tada: 
 
-ในการทำงานมีการใช้ สัญลักษณ์(Icon) ต่างๆ จริงที่ได้กำหนดกันภายในทีม เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่างๆ ของไฟล์ใน Project 
+ในการทำงานมีการใช้ สัญลักษณ์(Icon) ต่าง ๆ จริงที่ได้กำหนดกันภายในทีม เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่าง ๆ ของไฟล์ใน Project 
 >
 ![ตัวอย่าง Commit Message ใน  Branch Main](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/CM%20Branch%20main.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่าง Commit Message ใน  Branch Main***
@@ -13,17 +13,17 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : Branch Strategy***
 
-เราได้ทำการแตก Branch เป็น 3 ส่วนหลักๆ คือ
+เราได้ทำการแตก Branch เป็น 3 ส่วนหลัก ๆ คือ
 
-> 1. Branch Main
+> Branch Main
 
 เป็น Branch ที่ใช้สำหรับเก็บ Project ตอนเป็น Product เราก็ Setting ทุกอย่างให้พร้อมก่อนที่จะเอาเข้ามาใน Branch นี้เพราะ Branch นี้เราจะใช้สำหรับ Deploy ขึ้น Server เลย
 
-> 2. Branch Dev
+> Branch Dev
 
 เป็น Branch ที่แตกมาจาก Branch Main โดยเราจะใช้ Branch นี้สำหรับพัฒนาโปรแกรม และเมื่อ Coding เสร็จแล้วมาเก็บในนี้เพื่อลอง Test กันก่อนว่ามี Error หรือ Bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน และถ้า test แล้วไม่พบ error หรือ bug จึงค่อย merge เข้า branch main
 
-> 3. Branch สำหรับ Coding
+> Branch สำหรับ Coding
 
 เมื่อคนในทีมต้องการ Coding Feature ต่างๆจะต้องแตก Branch จาก Branch Dev ไป Coding Feature นั้นๆโดยเฉพาะ เมื่อ Coding Feature เสร็จแล้วค่อย Merge เข้า Branch Dev
 EX. Branch Feature-randomMenu , Feature-randomDisplay
