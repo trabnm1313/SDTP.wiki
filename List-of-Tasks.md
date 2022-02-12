@@ -9,17 +9,17 @@
 
 ผู้รับผิดชอบ Task : วรเมธ สาริกาเกตุ
 
-Description : หน้า Main เป็นหน้าหลักที่ user จะเข้ามาพบเจอเป็นส่วนแรก โดยจะทำหน้าที่ลิงก์ไปที่ส่วนอื่นๆของเว็บไซต์
+Description : หน้า Main เป็นหน้าหลักที่ User จะเข้ามาพบเจอเป็นส่วนแรก โดยจะทำหน้าที่ลิงก์ไปที่ส่วนอื่น ๆ ของเว็บไซต์
 
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Main%20Page.png?raw=true" width="400">
 
 ### Subtasks:
-* สร้าง component (เวลาทำงาน 1 ชม.)
-  * สร้าง component ในส่วนของหน้า Main ให้ครบตาม UI Design
+* สร้าง Component (เวลาทำงาน 1 ชม.)
+  * สร้าง Component ในส่วนของหน้า Main ให้ครบตาม UI Design
 * จัดหน้า (เวลาทำงาน 1 ชม.)
-  * จัด component ให้แสดงผลตรงตาม UI Design ของหน้า Main 
+  * จัด Component ให้แสดงผลตรงตาม UI Design ของหน้า Main 
 * เชื่อมกับหน้า Filter (เวลาทำงาน 1 ชม.)
-  * เชื่อมต่อหน้า Main ให้สามารถ Navigate ไปหน้า FIlter ได้
+  * เชื่อมต่อหน้า Main ให้สามารถ Navigate ไปหน้า Filter ได้
 
 ### เงื่อนไขการสำเร็จ: สามารถแสดงผลหน้า Main ได้ตามที่ Design ไว้
 
@@ -29,17 +29,17 @@ Description : หน้า Main เป็นหน้าหลักที่ us
 
 ผู้รับผิดชอบ Task : สุเมธ ศิลมั่น
 
-Description : หน้า Menu Filter เป็นส่วนหนึ่งของ Feature: Random Menu เป็นหน้าสำหรับเอาไว้เลือก filter เพื่อให้ระบบสุ่มเมนูออกมาได้ตรงตามความต้องการ 
+Description : หน้า Menu Filter เป็นส่วนหนึ่งของ Feature: Random Menu เป็นหน้าสำหรับเอาไว้เลือก Filter เพื่อให้ระบบสุ่มเมนูออกมาได้ตรงตามความต้องการ 
 
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Menu%20Filter%20Page.png?raw=true" width="400">
 
 ### Subtasks:
-* สร้าง component (เวลาทำงาน 1 ชม.) 
-  * สร้าง component ในส่วนของหน้า Menu Filter ให้ครบตาม UI Design 
+* สร้าง Component (เวลาทำงาน 1 ชม.) 
+  * สร้าง Component ในส่วนของหน้า Menu Filter ให้ครบตาม UI Design 
 * จัดหน้า (เวลาทำงาน 1 ชม.) 
-  * จัด component ให้แสดงผลตรงตาม UI Design ของหน้า Menu Filter 
-* เชื่อม component กับ data (เวลาทำงาน 30 น.) 
-  * เชื่อม vue model กับ data ต่างๆ 
+  * จัด Component ให้แสดงผลตรงตาม UI Design ของหน้า Menu Filter 
+* เชื่อม Component กับ data (เวลาทำงาน 30 น.) 
+  * เชื่อม Cue model กับ Data ต่างๆ 
 * เชื่อมกับหน้า Main (เวลาทำงาน 1 ชม.) 
   * สร้าง Navigation ไปที่หน้า Main และ หน้า RandomDisplay
 
@@ -66,6 +66,9 @@ Description :  หน้าแสดงผลลัพธ์การสุ่�
   * เชื่อมต่อ API หลังบ้านเพื่อทำการดึงข้อมูลจาก Firestore 
 
 ### เงื่อนไขการสำเร็จ:  สามารถแสดงผลลัพธ์การสุ่ม Manu ที่ทำการดึงข้อมูลจาก API ได้สำเร็จ เเละสามารถกดย้อนกลับไปหาหน้า Filter ได้
+
+
+-------------------------------
 
 # Backend Tasks
 ### Collaborators
