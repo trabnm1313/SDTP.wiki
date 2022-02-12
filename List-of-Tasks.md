@@ -3,15 +3,15 @@
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Cheesekung.jpg?raw=true" width="120"> | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/EveGalaxy.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Sumate208.png?raw=true" width="120"> |
 | :---: | :---: | :---: |
 | ปิยะพิชฌ์ จุลพันธ์ | วรเมธ สาริกาเกตุ | สุเมธ ศิลมั่น |
-## Task Name : หน้า Main
+## Task : หน้า Main
 
-{ รูป Task Main }
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20Main%20Page.png?raw=true" width="300">
 
 ผู้รับผิดชอบ Task : วรเมธ สาริกาเกตุ
 
 Description : หน้า Main เป็นหน้าหลักที่ user จะเข้ามาพบเจอเป็นส่วนแรก โดยจะทำหน้าที่ลิงก์ไปที่ส่วนอื่นๆของเว็บไซต์
 
- {รูป Subtask Main}
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Main%20Page.png?raw=true" width="250">
 
 ### Subtasks:
 * สร้าง component (เวลาทำงาน 1 ชม.)
@@ -25,13 +25,13 @@ Description : หน้า Main เป็นหน้าหลักที่ us
 
 ## Task : หน้า Menu Filter
 
-{ รูป Task Menu Filter   }
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20Menu%20Filter%20Page.png?raw=true" width="300">
 
 ผู้รับผิดชอบ Task : สุเมธ ศิลมั่น
 
 Description : หน้า Menu Filter เป็นส่วนหนึ่งของ Feature: Random Menu เป็นหน้าสำหรับเอาไว้เลือก filter เพื่อให้ระบบสุ่มเมนูออกมาได้ตรงตามความต้องการ 
 
- { รูป Subtask Menu FIlter }
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Menu%20Filter%20Page.png?raw=true" width="250">
 
 ### Subtasks:
 * สร้าง component (เวลาทำงาน 1 ชม.) 
