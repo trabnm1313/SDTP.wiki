@@ -14,7 +14,7 @@
   * [Approve Criteria](https://github.com/trabnm1313/SDTP/wiki/Approve-Criteria)
 * [Week 4 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-4-Assignment)
   * [Killer Feature](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))
-  * [List of Tasks]()
+  * [List of Tasks](https://github.com/trabnm1313/SDTP/wiki/List-of-Tasks)
   * [Deployment]()
   * [Coding with Team]()
   * [Structure of Task]()
