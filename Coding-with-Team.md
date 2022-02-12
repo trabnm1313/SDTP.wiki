@@ -34,7 +34,7 @@
 
 ได้มีการทำ Pull Request(PR) กันจริงๆทุกครั้งก่อนที่จะ Merge Branch 
 ![Pull Request ทั้งหมด](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/All%20PR.PNG)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่างการขอ Merge Branch โดย Pull Request***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่างการขอ Merge Branch โดย Pull Request***
 
 > การทำ Review
 
