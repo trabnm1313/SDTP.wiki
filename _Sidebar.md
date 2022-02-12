@@ -17,7 +17,7 @@
   * [Structure of Task](https://github.com/trabnm1313/SDTP/wiki/Structure-of-Task)
   * [List of Tasks](https://github.com/trabnm1313/SDTP/wiki/List-of-Tasks)
   * [Deployment](https://github.com/trabnm1313/SDTP/wiki/Deployment)
-  * [Demo](https://github.com/trabnm1313/SDTP/wiki/Demo)
+  * [Demo](https://github.com/trabnm1313/SDTP/wiki/Demo-&-Acceptance-Test)
   * [Coding with Team](https://github.com/trabnm1313/SDTP/wiki/Coding-with-Team)
   * [Asana](https://app.asana.com/0/1201672040217176/board)
 * [Week 5 Assignment]()
