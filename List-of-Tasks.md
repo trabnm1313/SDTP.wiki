@@ -1,4 +1,4 @@
-## Frontend Tasks
+# Frontend Tasks
 ### Collaborators
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Cheesekung.jpg?raw=true" width="120"> | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/EveGalaxy.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/Sumate208.png?raw=true" width="120"> |
 | :---: | :---: | :---: |
@@ -67,7 +67,7 @@ Description :  หน้าแสดงผลลัพธ์การสุ่�
 
 ### เงื่อนไขการสำเร็จ:  สามารถแสดงผลลัพธ์การสุ่ม Manu ที่ทำการดึงข้อมูลจาก API ได้สำเร็จ เเละสามารถกดย้อนกลับไปหาหน้า Filter ได้
 
-## Backend Tasks
+# Backend Tasks
 ### Collaborators
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/ReViewIVizz.jpg?raw=true" width="120"> | <img src="https://github.com/Bot-Bank100/SDTP/blob/picture/profile/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9B%E0%B8%A3.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/trabnm1313.jpg?raw=true" width="120"> |
 | :---: | :---: | :---: |
@@ -94,9 +94,31 @@ Description :  หน้าแสดงผลลัพธ์การสุ่�
   * นำ API ขึ้น Server Cloud Firebase
 
 ### เงื่อนไขการสำเร็จ: API สามารถดึงข้อมูลจาก Database เเล้วทำการสุ่มผลลัพธ์ออกมาส่งให้กับหน้าบ้านได้
+  
+## Task : ตัวควบคุมการ Create, Read, Update & Delete
+
+![CRUD](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20CRUD.png)
+
+ผู้รับผิดชอบ Task : ณชนน บุญสนอง
+
+![CRUD-Sub](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20CRUD.png)
+
+### Subtasks:
+* สร้าง API ที่ใช้ในการสร้างเมนูอาหาร
+  * เขียน API รับข้อมูลของเมนูอาหารและบันทึกลงระบบ
+* สร้าง API ที่ใช้ในการอ่านข้อมูลของเมนูอาหาร
+  * เขียน API ที่อ่านข้อมูลเมนูอาหารที่อยู่ในระบบ
+* สร้าง API ที่ใช้ในการอัพเดทรายการเมนูอาหาร
+  * เขียน API ที่ใช้ในการอัพเดทข้อมูลเมนูอาหารที่อยู่ภายในระบบ 
+* สร้าง API ที่ใช้ในการลบรายการเมนูอาหาร
+  * เขียน API ที่ใช้ในการลบข้อมูลอาหารที่อยู่ภายในระบบ 
+
+### เงื่อนไขการสำเร็จ: สามารถจัดการกับข้อมูลใน Database ได้
+  
+
 -------------------------------
 
-## Database Tasks
+# Database Tasks
 ### Collaborators
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/ReViewIVizz.jpg?raw=true" width="120"> | <img src="https://github.com/Bot-Bank100/SDTP/blob/picture/profile/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9B%E0%B8%A3.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/trabnm1313.jpg?raw=true" width="120"> |
 | :---: | :---: | :---: |
