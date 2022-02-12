@@ -1,4 +1,3 @@
-# Branching
 > คือการแตกกิ่งสาขาออกจาก master หรือ main โดยทั้งนี้
 
 ![Git flow](https://miro.medium.com/max/1228/1*Kl1cHV9Co9D9cSrn5LI4JA.png)
