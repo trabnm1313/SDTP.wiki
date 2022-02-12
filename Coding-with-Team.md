@@ -1,7 +1,7 @@
 ## Commit Message Format
 >การใช้สัญลักษณ์(icon) ex.:sparkles: / :wrench: / :tada: 
 
-ในการทำงานมีการใช้ สัญลักษณ์(icon) ต่างๆจริงที่ได้กำหนดกันภายในทีมจริง เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่างๆต้องไฟล์ใน Project 
+ในการทำงานมีการใช้ สัญลักษณ์(icon) ต่างๆจริงที่ได้กำหนดกันภายในทีม เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่างๆต้องไฟล์ใน Project 
 >
 ![ตัวอย่าง commit message ใน  branch main](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/CM%20Branch%20main.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่าง commit message ใน  branch main***
@@ -21,7 +21,7 @@
 
 > 2.Branch Dev
 
-เป็น branch ที่แตกมาจาก branch main โดยเราจะใช้ branch นี้สำหรับพัฒนาโปรแกรม เมื่อ Coding เสร็จแล้วมาเก็บในนี้ เพื่อลอง test กันก่อนว่ามี error หรือ bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน ถ้าไม่เจอ error หรือ bug จึง merge เข้า Branch Main
+เป็น branch ที่แตกมาจาก branch main โดยเราจะใช้ branch นี้สำหรับพัฒนาโปรแกรม เมื่อ Coding เสร็จแล้วมาเก็บในนี้ เพื่อลอง test กันก่อนว่ามี error หรือ bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน และ ถ้า test แล้วไม่พบ error หรือ bug จึงค่อย merge เข้า Branch Main
 
 > 3.Branch สำหรับ Coding
 
