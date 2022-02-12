@@ -1,6 +1,6 @@
 ## สารบัญอยู่ทางนี้เลยฮะ
 [Killer Feature](https://github.com/trabnm1313/SDTP/wiki/Flow-1-(Feature:-RANDOM-MENU))  
-[List of Tasks]()  
+[List of Tasks](https://github.com/trabnm1313/SDTP/wiki/List-of-Tasks)  
 [Deployment]()  
 [Coding with Team]()  
 [Structure of Task]()  
