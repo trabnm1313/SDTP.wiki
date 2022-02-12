@@ -126,5 +126,45 @@ Description :  หน้าแสดงผลลัพธ์การสุ่�
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/ReViewIVizz.jpg?raw=true" width="120"> | <img src="https://github.com/Bot-Bank100/SDTP/blob/picture/profile/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9B%E0%B8%A3.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/trabnm1313.jpg?raw=true" width="120"> |
 | :---: | :---: | :---: |
 | เกษราภรณ์ เดชบุญ | ณชนน บุญสนอง | ธนาธร เรืองอารี |
-### Tasks
-นำรูปมาแปะและเขียนอธิบาย
+
+## Task : ขึ้น Database
+
+![Database](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20To%20Database.png?raw=true)
+
+ผู้รับผิดชอบ Task : เกษราภรณ์ เดชบุญ
+
+Description : สร้างข้อมูลของเมนูอาหารเพื่อนำข้อมูลเข้าไปใน Firebase - Cloud Firestore สำหรับให้ Random Menu API เรียกใช้ในการสุ่มเมนูอาหาร
+
+![Subtasks Database](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20To%20Database.png?raw=true)
+
+### Subtasks:
+* สร้าง & config Firebase (เวลาทำงาน 30 นาที)
+  * ทำการสร้างและ Config Project Firebase สำหรับเก็บข้อมูลเมนูอาหาร
+* หาข้อมูล mock db เมนูเส้น 10 เมนู (เวลาทำงาน 1 ชม.)
+  * สร้างข้อมูลเมนูประเภทเส้นทั้งหมด 10 เมนู ตามรูปแบบ Menu Data Structure
+* หาข้อมูล mock db เมนูข้าว 10 เมนู (เวลาทำงาน 1 ชม.)
+  * สร้างข้อมูลเมนูประเภทข้าวทั้งหมด 10 เมนู ตามรูปแบบ Menu Data Structure
+* เอาข้อมูลลง db (เวลาทำงาน 1 ชม.) 
+  * นำข้อมูลเมนูประเภทเส้นและเมนูประเภทข้าวทั้งหมดเข้าไปใน Cloud Firestore ของ Firebase 
+
+### เงื่อนไขการสำเร็จ: มีข้อมูลเมนูอาหารอย่างน้อย 20 เมนูอยู่ใน Database พร้อมให้เรียกใช้งานได้
+
+***
+
+## Task : ส่วนการ Deployment
+
+![Deployment](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Task%20Deploy.png?raw=true)
+
+ผู้รับผิดชอบ Task : ปิยะพิชฌ์ จุลพันธ์
+
+![Subtasks Deploy](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Deploy.png?raw=true)
+
+### Subtasks:
+* Deploy Frontend (1 ชม.)
+  * นำส่วนของ Frontend ที่พัฒนามาขึ้นบน Firebase Web Hosting Service
+* Deploy Backend (1 ชม.) 
+  * นำส่วนของ Backend ที่พัฒนามาขึ้นบน Firebase Clound Function
+
+### เงื่อนไขการสำเร็จ: สามารถ Deploy เเล้ว เข้าถึงเว็บไซต์ได้จาก URL: https://sdtp-81222.web.app/ อย่างถูกต้อง
+
+***
