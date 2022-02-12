@@ -1,7 +1,7 @@
 ## Commit Message Format
 >การใช้สัญลักษณ์(icon) ex.:sparkles: / :wrench: / :tada: 
 
-ในการทำงานมีการใช้ สัญลักษณ์(icon) ต่างๆจริงที่ได้กำหนดกันภายในทีม เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่างๆต้องไฟล์ใน Project 
+ในการทำงานมีการใช้ สัญลักษณ์(icon) ต่างๆ จริงที่ได้กำหนดกันภายในทีม เพื่อเพิ่มความง่ายในการสังเกตการเปลี่ยนแปลงต่างๆ ของไฟล์ใน Project 
 >
 ![ตัวอย่าง commit message ใน  branch main](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/CM%20Branch%20main.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่าง commit message ใน  branch main***
@@ -15,17 +15,18 @@
 
 เราได้ทำการแตก Branch เป็น 3 ส่วนหลักๆคือ
 
-> 1.Branch Main
+> 1. Branch Main
 
-เป็น branch ที่ใช้สำหรับเก็บ project ตอนเป็น product เราก็ setting ทุกอย่างให้พร้อมก่อนที่จะเอาเข้ามาใน branch นี้ เพราะ branch นี้เราจะใช้สำหรับ deploy ขึ้น server เลย
+เป็น branch ที่ใช้สำหรับเก็บ project ตอนเป็น product เราก็ setting ทุกอย่างให้พร้อมก่อนที่จะเอาเข้ามาใน branch นี้เพราะ branch นี้เราจะใช้สำหรับ deploy ขึ้น server เลย
 
-> 2.Branch Dev
+> 2. Branch Dev
 
-เป็น branch ที่แตกมาจาก branch main โดยเราจะใช้ branch นี้สำหรับพัฒนาโปรแกรม เมื่อ Coding เสร็จแล้วมาเก็บในนี้ เพื่อลอง test กันก่อนว่ามี error หรือ bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน และ ถ้า test แล้วไม่พบ error หรือ bug จึงค่อย merge เข้า Branch Main
+เป็น branch ที่แตกมาจาก branch main โดยเราจะใช้ branch นี้สำหรับพัฒนาโปรแกรม และเมื่อ Coding เสร็จแล้วมาเก็บในนี้เพื่อลอง test กันก่อนว่ามี error หรือ bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน และถ้า test แล้วไม่พบ error หรือ bug จึงค่อย merge เข้า branch main
 
-> 3.Branch สำหรับ Coding
+> 3. Branch สำหรับ Coding
 
-เมื่อคนในทีมต้องการ Coding Feature ต่างๆจะต้องแตก Branch จาก Branch Dev ไป Coding Feature นั้นๆโดยเฉพาะ EX.Branch Feature-randomMenu
+เมื่อคนในทีมต้องการ Coding Feature ต่างๆจะต้องแตก Branch จาก Branch Dev ไป Coding Feature นั้นๆโดยเฉพาะ เมื่อ Coding Feature เสร็จแล้วค่อย merge เข้า Branch Dev
+EX. Branch Feature-randomMenu , Feature-randomDisplay
 
 
 
