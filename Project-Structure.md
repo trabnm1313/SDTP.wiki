@@ -11,28 +11,30 @@ TBD
 ![Random Menu API](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/backend_structure/RandomMenuAPI_structure.png)
   
 ### Controller
+* เป็น API ของหน้าสุ่มอาหาร มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ ประเภทอาหารและส่วนประกอบของอาหาร โดยจะนำข้อมูลไปค้นหาอาหารที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของอาหารจำนวน 3 เมนูในรูปแบบของ JSON มาแสดงยังฝั่งของ Frontend
+### Random Menu Service 
 * เป็น API ของหน้าสุ่มอาหาร มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ ประเภทอาหารและส่วนประกอบของอาหาร โดยจะนำข้อมูลไปค้นหาอาหารที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของอาหารจำนวน 3 เมนูในรูปแบบของ JSON มาแสดงยังฝั่งของ Frontend 
 ### Menu Model
 ```
 { 
 
-	"menus": [ 
+    "menus": [ 
 
-		{ 
+        { 
 
-			"IDStore": <String>, 
+            "IDStore": <String>, 
 
-			"name": <String>, 
+            "name": <String>, 
 
-			"description": <String>, 
+            "description": <String>, 
 
-			"recipe": <Object>, 
+            "recipe": <Object>, 
 
-			"tags": Array<String>, 
+            "tags": Array<String>, 
 
-			"calorie": <Double>, 
+            "calorie": <Double>, 
 
-			"imageURL": <String>, 
+            "imageURL": <String>, 
 
                 },
                 { ... },
@@ -40,10 +42,46 @@ TBD
          ] 
 } 
 ```
-### Random Menu Service 
-* เป็น API ของหน้าสุ่มอาหาร มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ ประเภทอาหารและส่วนประกอบของอาหาร โดยจะนำข้อมูลไปค้นหาอาหารที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของอาหารจำนวน 3 เมนูในรูปแบบของ JSON มาแสดงยังฝั่งของ Frontend 
 ### Firestore 
 * เป็นส่วนที่ใช้เก็บข้อมูล Database เมนูอาหาร (Menu) สำหรับให้ Random Menu Service เรียกใช้เพื่อทำการสุ่มเมนูอาหาร 
 
-## StoreAPI 
+## StoreAPI
+  
+![Store API](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/backend_structure/StoreAPI_structure.png)
+  
+### Controller
+* เป็นตัวควบคุมการรับ Request จากหน้าบ้านและส่งออก Response ในรูปแบบ JSON โดยจะรับ Request จากหน้าบ้านพร้อมชื่อร้านค้าที่ต้องการจะค้นหาและ Response ข้อมูลของร้านค้าแต่ละร้านที่มีชื่อตรงกันกับที่รับมา
+##GET Store Service 
+* เป็น API ของหน้าร้านค้า มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ ชื่อของอาหารที่  User เลือก โดยจะนำข้อมูลไปค้นหาร้านอาหารที่มีอาหารชื่อตรงกับข้อมูลที่ได้รับมาใน Database และส่งข้อมูลเป็นหน้าร้านค้าที่มีอาหารที่ User ต้องการทั้งหมดในรูปแบบ JSON มาแสดงยังฝั่งของ Frontend  
+### Store Model
+```
+{ 
+
+    "stores": [ 
+
+        { 
+
+            "name": <String>, 
+
+            "description": <String>, 
+
+            "location": <String>, 
+
+            "rating": <Double>, 
+
+            "joinDate": <Date>, 
+
+            "phone": <String>, 
+
+            "menus":  Array<String> 
+
+        } 
+
+    ] 
+
+} 
+```
+### Firestore 
+* เป็นส่วนที่ใช้เก็บข้อมูล Database ร้านค้า (Store) สำหรับให้ GET Store Service เรียกใช้ข้อมูลของร้านค้า 
+
 ## OrderAPI
