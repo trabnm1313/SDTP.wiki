@@ -24,7 +24,7 @@ _ตัวอย่าง Task หน้า Main_
 ## Backend
 | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/ReViewIVizz.jpg?raw=true" width="120"> | <img src="https://github.com/Bot-Bank100/SDTP/blob/picture/profile/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9B%E0%B8%A3.jpg?raw=true" width="120">  | <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Profile%20Team/trabnm1313.jpg?raw=true" width="120"> |
 | :---: | :---: | :---: |
-| เกษราภรณ์ เดชบุญ | ณชนน บุญสนอง | ธนาธร เรืองอารี |
+| เกษราภรณ์ เดชบุญ | ณชนน บุญสนอง | ธนาทร เรืองอารี |
 
 **ในส่วนการกำหนดผู้รับชอบงาน**
  * Tasks แต่ละตัวจะมีการติด Tags ไว้เสมอเพื่อบ่งบอกว่าจะเป็นงานที่ส่วนไหนต้องรับผิดชอบ จะแบ่งโดยการแยก Tags: Frontend/Backend ไว้อย่างชัดเจน 
