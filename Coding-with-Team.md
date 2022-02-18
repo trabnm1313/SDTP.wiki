@@ -21,7 +21,7 @@
 
 > Branch Dev
 
-เป็น Branch ที่แตกมาจาก Branch Main โดยเราจะใช้ Branch นี้สำหรับพัฒนาโปรแกรม และเมื่อ Coding เสร็จแล้วมาเก็บในนี้เพื่อลอง Test กันก่อนว่ามี Error หรือ Bug ไหม ถ้ามีเราก็แก้ไขใน branch นี้ก่อน และถ้า test แล้วไม่พบ error หรือ bug จึงค่อย merge เข้า branch main
+เป็น Branch ที่แตกมาจาก Branch Main โดยเราจะใช้ Branch นี้สำหรับพัฒนาโปรแกรม และเมื่อ Coding เสร็จแล้วมาเก็บในนี้เพื่อลอง Test กันก่อนว่ามี Error หรือ Bug ไหม ถ้ามีเราก็แก้ไขใน Branch นี้ก่อน และถ้า Test แล้วไม่พบ Error หรือ Bug จึงค่อย Merge เข้า Branch Main
 
 > Branch สำหรับ Coding
 
@@ -33,7 +33,7 @@ EX. Branch Feature-randomMenu , Feature-randomDisplay
 ## Pull Request
 > ขอ Pull Request
 
-ได้มีการทำ Pull Request(PR) กันจริงๆทุกครั้งก่อนที่จะ Merge Branch 
+ได้มีการทำ Pull Request(PR) กันจริง ๆ ทุกครั้งก่อนที่จะ Merge Branch 
 ![Pull Request ทั้งหมด](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Coding%20with%20Team/All%20PR.PNG)
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;*&emsp;**Image : ตัวอย่างการขอ Merge Branch โดย Pull Request***
 
