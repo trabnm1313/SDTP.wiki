@@ -1,6 +1,13 @@
 # Frontend
   
-TBD
+![Front Stucture](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/frontend_structure/frontend_structure.png)
+
+## HTML 
+* เป็นส่วนที่ vue นั้น render ออกมาเป็น UI ที่แสดงผลให้กับ user และเป็นส่วนหลักที่ user จะใช้ติดต่อกับ pages และ components ต่างๆ 
+## App.js 
+* เป็น root ของหน้าทุกหน้า โดยมีหน้าที่เปรียบเสมือน renderer ที่จะแสดงผล components ในทุกครั้งที่มีการเปลี่ยนหน้าผ่านตัว router 
+## Router 
+* เป็นส่วนที่คอยทำหน้าที่เปลี่ยนเส้นทางไปในหน้าต่างๆ โดยทุกหน้าที่จะแสดงผลจะต้องมาลงทะเบียนที่ router เพื่อระบุ path ที่จะใช้ในการแสดงผลก่อนเสมอ  
 
 ***
   
