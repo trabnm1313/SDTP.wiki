@@ -38,8 +38,8 @@ Description : หน้า Menu Filter เป็นส่วนหนึ่ง�
   * สร้าง Component ในส่วนของหน้า Menu Filter ให้ครบตาม UI Design 
 * จัดหน้า (เวลาทำงาน 1 ชม.) 
   * จัด Component ให้แสดงผลตรงตาม UI Design ของหน้า Menu Filter 
-* เชื่อม Component กับ data (เวลาทำงาน 30 น.) 
-  * เชื่อม Cue model กับ Data ต่างๆ 
+* เชื่อม Component กับ Data (เวลาทำงาน 30 น.) 
+  * เชื่อม Component Model กับ Data ต่างๆ 
 * เชื่อมกับหน้า Main (เวลาทำงาน 1 ชม.) 
   * สร้าง Navigation ไปที่หน้า Main และ หน้า RandomDisplay
 
@@ -51,7 +51,7 @@ Description : หน้า Menu Filter เป็นส่วนหนึ่ง�
 
 ผู้รับผิดชอบ Task :  ปิยะพิชฌ์ จุลพันธ์
 
-Description :  หน้าแสดงผลลัพธ์การสุ่มให้ user ดู
+Description :  หน้าแสดงผลลัพธ์การสุ่มให้ User ดู
 
 <img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Task/List%20of%20Task/Subtask%20Random%20Display%20Page.png?raw=true" width="400">
 
