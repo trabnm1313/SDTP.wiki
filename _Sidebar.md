@@ -21,5 +21,5 @@
   * [Coding with Team](https://github.com/trabnm1313/SDTP/wiki/Coding-with-Team)
   * [Asana](https://app.asana.com/0/1201672040217176/board)
 * [Week 5 Assignment]()
-  * [Project Structure]()
-  * [Testing Strategies and Tools](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools)
+  * [Project Structure](https://github.com/trabnm1313/SDTP/wiki/Project-Structure)
+  * [Testing Strategies and Tools]()
