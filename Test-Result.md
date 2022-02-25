@@ -3,8 +3,8 @@
 
 ***
 
-## Backtend
-> ใช้ Jest ในการทดสอบ โดยทฤษฎีที่ทางกลุ่มของเราจะนำมาใช้คือ Data Coverage และ Code Coverage
+## Backend
+> ใช้ JEST ในการทดสอบ โดยทฤษฎีที่ทางกลุ่มของเราจะนำมาใช้คือ Data Coverage และ Code Coverage
 ## Data Coverage
 การทดสอบหาข้อผิดพลาดแบบ White-Box Testing โดยการใส่**ข้อมูล**ที่ Valid และ Invalid ให้กับ Business logic ของระบบสุ่มอาหาร (Random Menu) และตรวจสอบผลลัพธ์ว่าเป็นไปตามที่คาดหวังหรือไม่
 ## Code Coverage
