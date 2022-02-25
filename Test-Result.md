@@ -15,7 +15,7 @@
 
 * ผลลัพธ์จาก Jest ในแต่ละเส้นทางและแต่ละเงื่อนไข 
  
-สามารถดูข้อมูลผลลัพธ์ที่เตรียมไว้ใน Jest ได้จาก [Testing Strategies and Tools](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools)
+สามารถดูข้อมูลตัวอย่างที่เตรียมไว้ใน Jest ได้จาก [Testing Strategies and Tools](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools)
 
 ![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/backend_testing/image.png?raw=true) 
 * Response จาก Postman ของแต่ละเส้นทางและแต่ละเงื่อนไข
