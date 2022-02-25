@@ -36,6 +36,7 @@
 
 # Backend
 ดำเนินการ Test ด้วย **Jest**
+> Jest เป็น JavaScript Framework สำหรับการทำ Unit Testing เป็น Open Source ที่พัฒนาโดย Facebook ซึ่งมี Helper มี Function ต่างๆให้ใช้ ทำให้ง่ายต่อการเขียน Test
 * ## Unit Testing
 
   ![Test RandomMenuAPI](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/backend_testing/test_code2.png)
