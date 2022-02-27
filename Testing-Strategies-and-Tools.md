@@ -4,7 +4,7 @@
 
 * ## Unit Testing
  ![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/UnitTest.PNG?raw=true)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Code Unit Test***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Code Unit Test***
 
   * ### Home
     *  ทดสอบว่าเมื่อกดปุ่ม “สุ่มเลย” จะต้องสามารถ Redirect ได้ 
@@ -30,7 +30,7 @@
 * ## Components Testing
  
  ![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/CompoTest.PNG?raw=true)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Code Components Test***
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Code Components Test***
 
   *  ทดสอบว่าสามารถ Redirect จากหน้า Home -> FilterMenu -> RandomMenu -> Home ได้ 
   *  จากหน้า Filter สามารถส่งค่าไปที่หน้า RandomMenu ได้ถูกต้อง และหน้า RandomMenu สามารถรับค่ามาใช้ได้ 
