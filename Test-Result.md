@@ -1,6 +1,45 @@
 # Test Result and Code/Test Coverage
 ## Frontend
 
+> ขั้นตอนการ Set-Up ก่อน Run Testing
+
+* เปิด Folder ที่ Clone มาใน Visual Studio Code
+
+* เปิด Terminal แล้วเข้าไปที่ Folder App ด้วยคำสั่ง ‘cd app’
+
+* ติดตั้ง Node Modules ด้วยคำสั่ง ‘yarn install’
+
+* Run App ด้วยคำสั่ง ’yarn serve ‘
+
+> ผลลัพธ์จาก Cypress ในการทำ Component Testing 
+
+* Run Component Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘yarn components-testing’
+
+&emsp;&emsp;&emsp;&emsp;![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/ResultCompoTest.PNG?raw=true) 
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Result Component Testing จาก Cypress***
+
+จาก Result ที่ได้ดังรูปตัวอย่างด้านบนจะเห็นได้ว่ามีการ Test ตามที่ได้ออกแบบไว้ที่ [Components Testing](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools#components-testing)
+
+
+> ผลลัพธ์จาก Cypress ในการทำ Unit Testing 
+
+* Run Unit Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘yarn unit-testing’
+
+&emsp;&emsp;&emsp;&emsp;![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/ResultUnitTest.PNG?raw=true) 
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่าง Result Unit Testing จาก Cypress***
+
+จาก Result ที่ได้ดังรูปตัวอย่างด้านบนจะเห็นได้ว่ามีการ Test ตามที่ได้ออกแบบไว้ที่ [Unit Testing](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools#unit-testing)
+
+> ผลลัพธ์จากการทำ Acceptance Testing 
+* ในการทดสอบ Design ของแต่ละหน้า มีการถามถึงความพึงพอใจจากคนในทีมทุกคน
+  * โดยที่คนในทีมทุกคนมีความพึงพอใจกับการ Design ในแต่ละหน้า
+
+  &emsp;&emsp;&emsp;&emsp;![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/AcceptanceTest.PNG?raw=true) 
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;***Image : ตัวอย่างความพอใจต่อ Design จากคนในทีม***
+
 ***
 
 ## Backend
