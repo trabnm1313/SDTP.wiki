@@ -13,7 +13,7 @@
 
 > ผลลัพธ์จาก Cypress ในการทำ Component Testing 
 
-* Run Component Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘yarn components-testing’
+* Run Component Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘cd app’ แล้วตามด้วย ‘yarn components-testing’
 
 &emsp;&emsp;&emsp;&emsp;![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/ResultCompoTest.PNG?raw=true) 
 
@@ -24,7 +24,7 @@
 
 > ผลลัพธ์จาก Cypress ในการทำ Unit Testing 
 
-* Run Unit Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘yarn unit-testing’
+* Run Unit Test โดยเปิด Terminal ใหม่แล้วพิมพ์คำสั่ง ‘cd app’ แล้วตามด้วย ‘yarn unit-testing’
 
 &emsp;&emsp;&emsp;&emsp;![](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Cypress%20Test/ResultUnitTest.PNG?raw=true) 
 
