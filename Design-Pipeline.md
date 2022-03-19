@@ -5,8 +5,6 @@
 ![Frontend-pipeline](https://github.com/trabnm1313/SDTP/blob/dev/conception%20image/Assets/Week6/Frontend-pipeline.png?raw=true)
 
 ### Pull Code
-* Stage 1 ทำการดึง Code มาจาก Branch `main` ของโปรเจค
-
 ```
 pipeline {
     agent any
@@ -18,9 +16,9 @@ pipeline {
             }
         }
 ```
+* Stage 1 ทำการดึง Code มาจาก Branch `main` ของโปรเจค
 
 ### Download Dependencies
-* Stage 2 ทำการดาวน์โหลดและติดตั้น Dependencies ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `yarn install`
 
 ```
 stage('Download Dependencies') {
@@ -31,9 +29,9 @@ stage('Download Dependencies') {
             }
         }
 ```
+* Stage 2 ทำการดาวน์โหลดและติดตั้น Dependencies ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `yarn install`
 
 ### Component Test
-* Stage 3 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `yarn components-testing`
 
 ```
 stage('Conponents Testing') {
@@ -44,13 +42,13 @@ stage('Conponents Testing') {
             }
         }
 ```
+* Stage 3 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `yarn components-testing`
 
 ### Deploy
 * ทำการ Deploy (*ยังไม่มีการ Deploy)
 ### Connect Backend
 * มีการเชื่อมต่อกับฝั่ง Backend
 ### End-to-End Test
-* Stage 4 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `yarn e2e_test`
 ```
 stage('E2E Testing') {
             steps {
@@ -61,8 +59,10 @@ stage('E2E Testing') {
         }
     }
 ```
+* Stage 4 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `yarn e2e_test`
+
 ### Noti
-* ทำการสรุปผลของการทำงานทั้งหมดและแจ้งเตือนให้กับคนในทีม
+* Stage 5 ทำการสรุปผลของการทำงานทั้งหมดและแจ้งเตือนให้กับคนในทีม
 
 ***
 
