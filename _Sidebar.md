@@ -25,5 +25,5 @@
   * [Testing Strategies and Tools](https://github.com/trabnm1313/SDTP/wiki/Testing-Strategies-and-Tools)
   * [Testing Result](https://github.com/trabnm1313/SDTP/wiki/Test-Result)
   * [Commit & Line Change](https://github.com/trabnm1313/SDTP/wiki/Commit-&-Line-Change)
-* [Week 6 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-5-Assignment)
+* [Week 6 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-6-Assignment)
   * [Design Pipeline](https://github.com/trabnm1313/SDTP/wiki/Design-Pipeline)
