@@ -6,16 +6,61 @@
 
 ### Pull Code
 * Stage 1 ทำการดึง Code มาจาก Branch `main` ของโปรเจค
+
+```
+pipeline {
+    agent any
+
+    stages {
+        stage('Pull Code') {
+            steps {
+                git branch: 'dev', url: 'https://github.com/trabnm1313/SDTP.git'
+            }
+        }
+```
+
 ### Download Dependencies
 * Stage 2 ทำการดาวน์โหลดและติดตั้น Dependencies ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `yarn install`
+
+```
+stage('Download Dependencies') {
+            steps {
+                dir("app"){
+                    sh 'yarn install'
+                }
+            }
+        }
+```
+
 ### Component Test
 * Stage 3 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `yarn components-testing`
+
+```
+stage('Conponents Testing') {
+            steps {
+                dir("app"){
+                    sh 'yarn run components-testing'
+                }
+            }
+        }
+```
+
 ### Deploy
 * ทำการ Deploy (*ยังไม่มีการ Deploy)
 ### Connect Backend
 * Stage 5 มีการเชื่อมต่อกับฝั่ง Backend
 ### End-to-End Test
 * Stage 6 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `yarn e2e_test`
+```
+stage('E2E Testing') {
+            steps {
+                dir("app"){
+                    echo "E2E mockup"
+                }
+            }
+        }
+    }
+```
 ### Noti
 * Stage 7 ทำการสรุปผลของการทำงานทั้งหมดและแจ้งเตือนให้กับคนในทีม
 
