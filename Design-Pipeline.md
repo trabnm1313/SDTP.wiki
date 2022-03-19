@@ -27,6 +27,21 @@
 
 ![Backend-pipeline](https://github.com/trabnm1313/SDTP/blob/dev/conception%20image/Assets/Week6/pipeline.png?raw=true)
 
-> Description
-
-* เพิ่มรายละเอียด
+## Pull Code
+* Stage 1 ทำการดึง Code มาจาก Branch `backend-jest-testing` ของโปรเจค
+## Download Dependencies
+* Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependencies ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `npm install`
+## Unit Test
+* Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง `npm unit_test`
+## Component Test
+* Stage 4 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `npm component_test`
+## Deploy
+* Stage 5 ทำการ Deploy ลง Firebase
+### Database
+* มีการเชื่อมและใช้ข้อมูลใน Database 
+## End-to-End Test
+* Stage 6 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `npm e2e_test`
+### Database
+* มีการเชื่อมและใช้ข้อมูลใน Database 
+## Noti
+* Stage 7 ทำการสรุปและบันทึกผลของการทำงานทั้งหมดให้กับคนในทีมผ่าน log
