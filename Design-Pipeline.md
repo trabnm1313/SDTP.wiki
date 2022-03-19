@@ -2,7 +2,7 @@
 
 > Pipeline Frontend
 
-![Frontend-pipeline](https://github.com/trabnm1313/SDTP/blob/dev/conception%20image/Assets/Week6/pipeline-Frontend.png?raw=true)
+![Frontend-pipeline](https://github.com/trabnm1313/SDTP/blob/dev/conception%20image/Assets/Week6/Frontend-pipeline.png?raw=true)
 
 ### Pull Code
 * Stage 1 ทำการดึง Code มาจาก Branch `main` ของโปรเจค
