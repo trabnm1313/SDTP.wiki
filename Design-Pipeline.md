@@ -48,9 +48,9 @@ stage('Conponents Testing') {
 ### Deploy
 * ทำการ Deploy (*ยังไม่มีการ Deploy)
 ### Connect Backend
-* Stage 5 มีการเชื่อมต่อกับฝั่ง Backend
+* มีการเชื่อมต่อกับฝั่ง Backend
 ### End-to-End Test
-* Stage 6 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `yarn e2e_test`
+* Stage 4 ทำการทดสอบในรูปแบบของ End-to-End Test โดยใช้คำสั่ง `yarn e2e_test`
 ```
 stage('E2E Testing') {
             steps {
@@ -62,7 +62,7 @@ stage('E2E Testing') {
     }
 ```
 ### Noti
-* Stage 7 ทำการสรุปผลของการทำงานทั้งหมดและแจ้งเตือนให้กับคนในทีม
+* ทำการสรุปผลของการทำงานทั้งหมดและแจ้งเตือนให้กับคนในทีม
 
 ***
 
