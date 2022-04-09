@@ -32,3 +32,6 @@
   * [Automate Build](https://github.com/trabnm1313/SDTP/wiki/Automate-Build)
   * [Docker](https://github.com/trabnm1313/SDTP/wiki/Docker)
   * [Commit & Line Change #3](https://github.com/trabnm1313/SDTP/wiki/Commit-Line-Change-%233)
+* [Week 8 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-7-Assignment)
+  * [Docker Compose](https://github.com/trabnm1313/SDTP/wiki/Docker-Compose)
+  * [Versioning](https://github.com/trabnm1313/SDTP/wiki/Versioning)
