@@ -35,3 +35,8 @@
 * [Week 8 Assignment](https://github.com/trabnm1313/SDTP/wiki/Week-7-Assignment)
   * [Docker Compose](https://github.com/trabnm1313/SDTP/wiki/Docker-Compose)
   * [Versioning](https://github.com/trabnm1313/SDTP/wiki/Versioning)
+* [Week 9 Assignment]()
+  * [Build/Deploy Docker with Jenkins]()
+  * [New Feature]()
+  * [สรุปบทความ]()
+  * [Commit & Line Change #5]()
