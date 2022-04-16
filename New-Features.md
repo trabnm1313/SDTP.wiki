@@ -1,11 +1,11 @@
 ## User Flow
 * ผู้ใช้งานหลัก : Customer
 
-![New Feature User Flow]()
+![New Feature User Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Features%20Recipe/Recipe_Userflow.png)
 
 ## UI Flow
 
-![New Feature UI Flow]()
+![New Feature UI Flow](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Features%20Recipe/Recipe_UIflow.png)
 
 ### Main Page
 > เป็นหน้าแรกที่ User จะได้เจอเมื่อเข้ามาในเว็บไซต์ ทำหน้าที่เป็นหน้าหลักในการเชื่อมไปยังหน้าอื่นๆต่อไป
@@ -50,14 +50,20 @@
 ***
 
 ## Acceptance Test
-| Case No | Case Name | Case Decription | Input | Expected Result | Test Result |
+| Case No | Case Name | Case Description | Input | Expected Result | Test Result |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
-| 1 | - | - | - | - | - |
+| 1 | หาอาหารจากชื่อ | หาอาหารจากชื่อที่ใส่ไปในช่อง Search | {name: "ยำขนมจีน"} | {"message": "OK","menu": [{"id": "14","name":"ยำขนมจีน",...}]} | แสดงเมนูอาหารทั้งหมดที่มีชื่อ "ยำขนมจีน" |
+| 2 | หาอาหารจากชื่อ | หาอาหารจากชื่อที่ใส่ไปในช่อง Search | {name: "ก๋วยเตี๋ยวไก่ตุ๋นมะระ"} | {"message": "OK","menu": [{"id": "11","name": "ก๋วยเตี๋ยวไก่ตุ๋นมะระ",...}]} | แสดงเมนูอาหารทั้งหมดที่มีชื่อว่า "ก๋วยเตี๋ยวไก่ตุ๋นมะระ" |
+| 3 | หาอาหารจากชื่อ | หาอาหารจากชื่อที่ใส่ไปในช่อง Search | {name: "ขนมจีนผัดขี้เมากุ้ง"} | {"message": "OK","menu": [{{"id": "12","name": "ขนมจีนผัดขี้เมากุ้ง",...}]} | แสดงเมนูอาหารทั้งหมดที่มีชื่อว่า "ขนมจีนผัดขี้เมากุ้ง" |
+| 4 | หาอาหารจากชื่อ | หาอาหารจากชื่อที่ใส่ไปในช่อง Search | {name: ""} | {"status": 400,"err": "Missing name menu parameter."} | แสดง Error status 400 |
 
 **Data Sample for Acceptance Test**
-| id | name | tag 1 | tag 2 | tag 3 |
-| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
-| 1 | - | - | - | - |
+| id | name |
+| :-----------: | :-----------: |
+| 14 | ยำขนมจีน |
+| 11 | ก๋วยเตี๋ยวไก่ตุ๋นมะระ |
+| 12 | ขนมจีนผัดขี้เมากุ้ง |
+
 
 ***
 
@@ -86,8 +92,8 @@
   
 ![BackendLogo](https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/logo/backend-logo.png)
   
- ### Random Menu API  
-> ใข้สำหรับสุ่มเมนูอาหารมากสุด 3 เมนูโดยใช้ Filters/Tags ที่ User ใส่เข้ามา
+ ### Search Menu API  
+> ใข้สำหรับค้นหาเมนูอาหารที่ User สนใจตาม ชื่ออาหาร และ Filters/Tags ที่ User ใส่เข้ามา
   
 <table>
 <tbody>
@@ -97,15 +103,11 @@
   </tr>
   <tr>
     <td>Port</td>
-    <td></td>
+    <td>3083</td>
   </tr>
   <tr>
     <td>Request</td>
     <td>GET</td>
-  </tr>
-  <tr>
-    <td>Parameters</td>
-    <td></td>
   </tr>
   <tr>
     <td>Response</td>
@@ -113,22 +115,22 @@
   </tr>
   <tr>
     <td rowspan="4">Status Message<br></td>
-    <td> - </td>
+    <td> 200 OK </td>
   </tr>
   <tr>
-    <td> - </td>
+    <td> 400 Missing name menu parameter </td>
   </tr>
   <tr>
-    <td> - </td>
+    <td> 404 Not Found </td>
   </tr>
   <tr>
-    <td> - </td>
+    <td> 500 Internal Server Error </td>
   </tr>
 </tbody>
 </table>  
   
  ### Flow
-<img src="" alt="flow backend">
+<img src="https://github.com/trabnm1313/SDTP/blob/main/conception%20image/Assets/Features%20Recipe/Recipe_Flow.png" alt="flow backend">
 
 ***
 
